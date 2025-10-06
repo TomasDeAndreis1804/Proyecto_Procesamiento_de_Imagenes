@@ -30,6 +30,7 @@ data/processed.tar*
 data/*.zip
 data/*.tar*
 *.ppm
+
 *.jpg
 *.jpeg
 *.tif
@@ -37,11 +38,13 @@ data/*.tar*
 *.bmp
 
 # ===== MODELOS / CACHE =====
+*.pt
 *.pth
 *.ckpt
 *.onnx
 *.h5
-
+data/cache/*.npz
+data/cache/*.joblib
 
 # ===== NOTEBOOKS TEMP =====
 .notebooks/
@@ -63,3 +66,8 @@ outputs/
 Thumbs.db
 Desktop.ini
 
+# ===== OTROS =====
+*.gz
+*.zip
+*.tar
+*.7z
