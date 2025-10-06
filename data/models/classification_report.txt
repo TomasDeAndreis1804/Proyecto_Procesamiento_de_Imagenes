@@ -1,0 +1,49 @@
+                                             precision    recall  f1-score   support
+
+                       Speed limit (20km/h)     1.0000    1.0000    1.0000        27
+                       Speed limit (30km/h)     0.9969    0.9938    0.9954       325
+                       Speed limit (50km/h)     1.0000    1.0000    1.0000       314
+                       Speed limit (60km/h)     1.0000    1.0000    1.0000       191
+                       Speed limit (70km/h)     0.9971    0.9971    0.9971       344
+                       Speed limit (80km/h)     1.0000    1.0000    1.0000       335
+                End of speed limit (80km/h)     1.0000    1.0000    1.0000       135
+                      Speed limit (100km/h)     1.0000    1.0000    1.0000       106
+                      Speed limit (120km/h)     1.0000    1.0000    1.0000        59
+                                 No passing     1.0000    1.0000    1.0000       159
+          No passing vehicles over 3.5 tons     1.0000    1.0000    1.0000       167
+               Right-of-way at intersection     1.0000    1.0000    1.0000        27
+                              Priority road     1.0000    1.0000    1.0000       346
+                                      Yield     1.0000    1.0000    1.0000        37
+                                       Stop     1.0000    1.0000    1.0000        52
+                                No vehicles     1.0000    1.0000    1.0000        49
+          Vehicles over 3.5 tons prohibited     1.0000    1.0000    1.0000        76
+                                   No entry     1.0000    1.0000    1.0000        45
+                            General caution     1.0000    1.0000    1.0000       231
+                       Dangerous curve left     1.0000    0.9888    0.9944        89
+                      Dangerous curve right     1.0000    1.0000    1.0000        31
+                               Double curve     1.0000    1.0000    1.0000        77
+                                 Bumpy road     1.0000    1.0000    1.0000        38
+                              Slippery road     1.0000    1.0000    1.0000       212
+                  Road narrows on the right     1.0000    1.0000    1.0000        78
+                                  Road work     1.0000    1.0000    1.0000       108
+                            Traffic signals     1.0000    1.0000    1.0000        36
+                                Pedestrians     1.0000    1.0000    1.0000       101
+                          Children crossing     1.0000    1.0000    1.0000        67
+                          Bicycles crossing     1.0000    1.0000    1.0000       183
+                         Beware of ice/snow     1.0000    1.0000    1.0000        52
+                      Wild animals crossing     1.0000    1.0000    1.0000        27
+        End of all speed and passing limits     1.0000    1.0000    1.0000       332
+                           Turn right ahead     1.0000    1.0000    1.0000        48
+                            Turn left ahead     0.9967    1.0000    0.9983       299
+                                 Ahead only     1.0000    1.0000    1.0000        58
+                       Go straight or right     1.0000    1.0000    1.0000        44
+                        Go straight or left     1.0000    1.0000    1.0000        44
+                                 Keep right     0.9965    1.0000    0.9982       281
+                                  Keep left     1.0000    1.0000    1.0000        64
+                       Roundabout mandatory     1.0000    0.9951    0.9976       205
+                          End of no passing     0.9949    1.0000    0.9974       195
+End of no passing by vehicles over 3.5 tons     1.0000    1.0000    1.0000       187
+
+                                   accuracy                         0.9991      5881
+                                  macro avg     0.9996    0.9994    0.9995      5881
+                               weighted avg     0.9992    0.9991    0.9991      5881

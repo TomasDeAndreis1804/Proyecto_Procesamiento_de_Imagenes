@@ -1,0 +1,65 @@
+# ===== ENTORNOS VIRTUALES =====
+.venv/
+env/
+venv/
+ENV/
+*.env
+*.env.local
+.DS_Store
+
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+*.tmp
+*.bak
+
+# ===== DATA PESADA =====
+data/raw/
+data/processed/
+data/processed.zip
+data/raw.zip
+data/raw.tar*
+data/processed.tar*
+data/*.zip
+data/*.tar*
+*.ppm
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+
+# ===== MODELOS / CACHE =====
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+
+# ===== NOTEBOOKS TEMP =====
+.notebooks/
+.ipynb_checkpoints/
+
+# ===== VISUALIZACIONES / RESULTADOS =====
+*.svg
+*.pdf
+*.mp4
+*.avi
+*.gif
+reports/
+results/
+outputs/
+
+# ===== IDE / SISTEMA =====
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
