@@ -18,9 +18,8 @@ __pycache__/
 .ipynb_checkpoints/
 *.egg-info/
 
-# ===== DATA PESADA (NO subir imágenes crudas ni procesadas) =====
-data/raw/
-data/processed/
+# ===== DATA PESADA =====
+!data
 
 
 
