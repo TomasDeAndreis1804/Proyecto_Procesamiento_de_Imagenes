@@ -1,4 +1,4 @@
-# ===== ENTORNOS VIRTUALES =====
+# ===== ENTORNO / SISTEMA =====
 .venv/
 env/
 venv/
@@ -6,67 +6,56 @@ ENV/
 *.env
 *.env.local
 .DS_Store
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
 
 # ===== PYTHON =====
 __pycache__/
 *.py[cod]
 *$py.class
 .ipynb_checkpoints/
-*.pyo
-*.pyd
-*.so
 *.egg-info/
-*.log
-*.tmp
-*.bak
 
-# ===== DATA PESADA =====
+# ===== DATA PESADA (NO subir imágenes crudas ni procesadas) =====
 data/raw/
 data/processed/
-data/processed.zip
-data/raw.zip
-data/raw.tar*
-data/processed.tar*
-data/*.zip
-data/*.tar*
-*.ppm
 
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-*.bmp
 
-# ===== MODELOS / CACHE =====
+
+
+# ===== CACHE / FEATURES / BINARIOS PESADOS =====
+data/cache/
+# pero permite algunos archivos pequeños útiles:
+!data/cache/idx2name.json
+!data/cache/training_log.csv
+
+# Cualquier binario pesado común
+*.joblib
+*.npz
+*.pkl
+*.pickle
 *.pt
 *.pth
 *.ckpt
 *.onnx
 *.h5
-data/cache/*.npz
-data/cache/*.joblib
 
-# ===== NOTEBOOKS TEMP =====
-.notebooks/
-.ipynb_checkpoints/
-
-# ===== VISUALIZACIONES / RESULTADOS =====
+# ===== SALIDAS / REPORTES GRANDES =====
+reports/
+results/
+outputs/
 *.svg
 *.pdf
 *.mp4
 *.avi
 *.gif
-reports/
-results/
-outputs/
-
-# ===== IDE / SISTEMA =====
-.vscode/
-.idea/
-Thumbs.db
-Desktop.ini
 
 # ===== OTROS =====
+*.log
+*.tmp
+*.bak
 *.gz
 *.zip
 *.tar
